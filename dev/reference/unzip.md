@@ -103,9 +103,9 @@ zip_list(zipfile)
 #> # A data frame: 3 × 9
 #>   filename    compressed_size uncompressed_size timestamp           permissions
 #>   <chr>                 <dbl>             <dbl> <dttm>              <octmode>  
-#> 1 mydir/                    0                 0 2026-08-05 06:12:22 755        
-#> 2 mydir/file1              15                10 2026-08-05 06:12:22 644        
-#> 3 mydir/file2              16                11 2026-08-05 06:12:22 644        
+#> 1 mydir/                    0                 0 2026-12-01 09:05:40 755        
+#> 2 mydir/file1              15                10 2026-12-01 09:05:40 644        
+#> 3 mydir/file2              16                11 2026-12-01 09:05:40 644        
 #> # ℹ 4 more variables: crc32 <hexmode>, offset <dbl>, type <chr>,
 #> #   encryption <chr>
 
@@ -116,7 +116,7 @@ result[, c("filename", "path")]
 #> # A data frame: 3 × 2
 #>   filename    path                                        
 #>   <chr>       <chr>                                       
-#> 1 mydir/      /tmp/RtmpLkBDPM/file1ad866ec07e4/mydir/     
-#> 2 mydir/file1 /tmp/RtmpLkBDPM/file1ad866ec07e4/mydir/file1
-#> 3 mydir/file2 /tmp/RtmpLkBDPM/file1ad866ec07e4/mydir/file2
+#> 1 mydir/      /tmp/RtmpvzR5Su/file1ac0501453b6/mydir/     
+#> 2 mydir/file1 /tmp/RtmpvzR5Su/file1ac0501453b6/mydir/file1
+#> 3 mydir/file2 /tmp/RtmpvzR5Su/file1ac0501453b6/mydir/file2
 ```
